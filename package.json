@@ -1,0 +1,27 @@
+{
+  "name": "cs361-tagging-microservice",
+  "version": "1.0.0",
+  "description": "Categorization/tagging microservice for small pool CS361 assignment",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon controller.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoeU11/CS361-Tagging-microservice.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JoeU11/CS361-Tagging-microservice/issues"
+  },
+  "homepage": "https://github.com/JoeU11/CS361-Tagging-microservice#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-async-handler": "^1.2.0",
+    "nodemon": "^3.1.14"
+  }
+}
